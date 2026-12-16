@@ -1,3 +1,6 @@
+
+**Live Demo:** Try Password Strength Checker (https://arman-khan05.github.io/StrongPasswordchecker/)
+
 # Password Strength Checker
 
 A clean, lightweight web app built with vanilla HTML, CSS, and JavaScript that checks password strength in real time with a visual strength meter and a show/hide password toggle.
